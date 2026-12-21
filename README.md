@@ -9,6 +9,7 @@ Cybersecurity CTF write-ups documenting my methodology, exploitation techniques 
 | [NNS Travel](NNSCTF/NNS-Travel/) | Web | Path Traversal |
 | [Web Hacker 2](NNSCTF/Web-Hacker-2/) | Web | Insecure Direct Object Reference (IDOR) / Broken Object Level Authorization (BOLA) |
 | [PHP is my Passion](NNSCTF/PHP-is-my-Passion/) | Web | phpBB vulnerability exploitation |
+| [Simon](NNSCTF/Simon/) | Web | Business logic vulnerability / Insufficient server-side validation |
 
 ## GaslightCTF
 
